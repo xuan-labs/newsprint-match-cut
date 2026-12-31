@@ -1,0 +1,29 @@
+{
+  "name": "newsprint-match-cut",
+  "version": "1.0.0",
+  "description": "Frame-locked headline transitions and a vertical Chinese news montage built with Remotion",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.tsx",
+    "check": "tsc --noEmit",
+    "render": "remotion render src/index.tsx HeadlineLock out/headlines.mp4 --concurrency=3 --crf=13",
+    "render:vertical": "remotion render src/index.tsx WorldModel out/world-model.mp4 --concurrency=3 --crf=13"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.0",
+    "@fontsource/noto-sans-sc": "^6.0.1",
+    "@fontsource/noto-serif-sc": "^6.0.1",
+    "@fontsource/playfair-display": "^5.2.0",
+    "@fontsource/source-serif-4": "^5.2.0",
+    "@fontsource/unifrakturmaguntia": "^5.2.0",
+    "@remotion/cli": "4.0.548",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  }
+}
